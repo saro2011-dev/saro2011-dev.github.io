@@ -1,6 +1,5 @@
-::: {align="center"}
-`<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6A3D,55:25252B,100:111318&height=220&section=header&text=Saro%20Rashidpour&fontSize=42&fontColor=F8F7F4&fontAlignY=36&animation=fadeIn" width="100%" alt="Saro Rashidpour banner" />`{=html}
 
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6A3D,55:25252B,100:111318&height=220&section=header&text=Saro%20Rashidpour&fontSize=42&fontColor=F8F7F4&fontAlignY=36&animation=fadeIn" width="100%" alt="Saro Rashidpour banner" />
 ### Developer · Digital Builder · AI Explorer
 
 Building software, exploring technology, and turning ideas into
