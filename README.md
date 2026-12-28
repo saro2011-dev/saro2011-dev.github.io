@@ -1,6 +1,5 @@
 # Saro Rashidpour | Portfolio
 
-Based on kardo-portfolio by Kardo Heidari (github.com/imkardo), used with permission.
 
 ```sh
 npm install
